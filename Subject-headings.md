@@ -1,0 +1,2 @@
+For suggesting subject headings, we run a REST API with models that we trained on metadata: title and abstract of the publications. 
+For these models, we rely on Annif: a tool for automated subject indexing and classification that is developed at the National Libary of Finland. See https://annif.org/ and https://github.com/NatLibFi/Annif/ for more information on Annif. 
